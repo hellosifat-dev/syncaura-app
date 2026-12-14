@@ -55,6 +55,10 @@ SyncAura puts the apps you switch between all day into one place.
 
 The source code is private. This repository is the public home for screenshots, release notes and your feedback.
 
+## Developer
+
+SyncAura is designed and built by [Sifat Ahmed (সিফাত আহমেদ)](https://sifat.email/), a full-stack software developer from Bangladesh. Read the [SyncAura project case study](https://sifat.email/work/syncaura.html) for the architecture and development background.
+
 ## Feedback
 
 Found a bug or missing something? [Open an issue](../../issues) or write to **hello@syncaura.site**.
